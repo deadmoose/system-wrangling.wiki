@@ -1,9 +1,10 @@
 # Standard setup
 * Enable sloppy focus
-* Update keybindings
-** Alt+F1 - Alt+F4 = Switch to workspace N
-** Alt+Q = Close window
 * Use alt, not windows key for dragging windows around (Shoot, where did this live? I can't find it now)
+
+# Update keybindings
+* Alt+F1 - Alt+F4 = Switch to workspace N
+* Alt+Q = Close window
 
 # Unbreak sloppy focus
 
