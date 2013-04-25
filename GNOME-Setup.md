@@ -2,6 +2,10 @@ For the most part I try to stick to a vanilla setup and roll with the changes, b
 there are certain new tricks this old dog has issues learning.
 
 # Gnome-tweak-tool
+* Shell:
+ * Show date in clock = On
+* Theme:
+ * Menus Have Icons = On
 * Windows:
  * Action on title bar double-click = Toggle Shade
  * Window focus mode = Sloppy
