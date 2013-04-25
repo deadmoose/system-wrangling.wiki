@@ -15,6 +15,7 @@ Sloppy focus now waits for a pointer rest. Fix with "gsettings set org.gnome.she
 # Shell Extensions
 * [AlternateTab](https://extensions.gnome.org/extension/15/alternatetab/)
 * [Frippery Bottom Panel](https://extensions.gnome.org/extension/3/bottom-panel/)
+ * Lock to 4 workspaces
 * [Frippery Move Clock](https://extensions.gnome.org/extension/2/move-clock/)
 * [Frippery Panel Favorites](https://extensions.gnome.org/extension/4/panel-favorites/)
 * [No Topleft Hot Corner](https://extensions.gnome.org/extension/118/no-topleft-hot-corner/)
