@@ -1,6 +1,11 @@
-# Standard setup
-* Enable sloppy focus
-* Use alt, not windows key for dragging windows around (Shoot, where did this live? I can't find it now)
+For the most part I try to stick to a vanilla setup and roll with the changes, but
+there are certain new tricks this old dog has issues learning.
+
+# Gnome-tweak-tool
+* Windows:
+ * Action on title bar double-click = Toggle Shade
+ * Window focus mode = Sloppy
+ * Modifier to use for modified window click actions = Alt
 
 # Update keybindings
 * Alt+F1 - Alt+F4 = Switch to workspace N
