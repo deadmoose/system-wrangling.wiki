@@ -1,0 +1,15 @@
+
+# Install Software
+## Yum
+* tcsh ack
+* vim-enhanced vim-X11 vim-command-t
+* git git-svn mercurial svn cvs
+* pidgin pidgin-otr
+* gimp
+
+## 3rd party
+* [Chrome](https://www.google.com/intl/en/chrome/browser/)
+* [Dropbox](http://dropbox.com/)
+
+# Disable SELinux
+Edit /etc/selinux/config, set "SELINUX=disabled", reboot.
