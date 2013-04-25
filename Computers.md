@@ -1,5 +1,5 @@
 # Current
-* [[Tuvu]]
+* [[Tuku]]
 
 # Historic
 * [[Sedu]]
