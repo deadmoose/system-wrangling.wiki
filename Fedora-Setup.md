@@ -2,6 +2,7 @@
 # Install Software
 ## Yum
 * tcsh ack
+* maven ant
 * vim-enhanced vim-X11 vim-command-t
 * git git-svn mercurial svn cvs
 * pidgin pidgin-otr
