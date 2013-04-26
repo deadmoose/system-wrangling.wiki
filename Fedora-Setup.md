@@ -13,3 +13,6 @@
 
 # Disable SELinux
 Edit /etc/selinux/config, set "SELINUX=disabled", reboot.
+
+# Java
+*Insert hoopjumping here*
